@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" width="200" height="48">
+  <defs>
+    <linearGradient id="sageGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5B7F64"/>
+      <stop offset="100%" stop-color="#3F5C46"/>
+    </linearGradient>
+    <linearGradient id="brownGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BFA58E"/>
+      <stop offset="100%" stop-color="#8D6E63"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Icon Mark: Luxury Bed & Leaf Curve -->
+  <g transform="translate(6, 6)">
+    <!-- Headboard & Pillows -->
+    <rect x="4" y="10" width="28" height="6" rx="3" fill="url(#brownGrad)" />
+    <rect x="6" y="18" width="10" height="5" rx="2.5" fill="#EAE2D8" />
+    <rect x="20" y="18" width="10" height="5" rx="2.5" fill="#EAE2D8" />
+    
+    <!-- Mattress & Quilt Curve -->
+    <path d="M4 25 C10 23, 26 23, 32 25 L32 30 C32 31.5, 30.5 33, 29 33 L7 33 C5.5 33, 4 31.5, 4 30 Z" fill="url(#sageGrad)" />
+    
+    <!-- Delicate Botanical Leaf Accent -->
+    <path d="M28 8 C33 4, 36 7, 34 12 C30 14, 27 11, 28 8 Z" fill="#698F6B" opacity="0.9" />
+  </g>
+  
+  <!-- Typography -->
+  <text x="50" y="32" font-family="'Playfair Display', Georgia, serif" font-size="24" font-weight="700" fill="#2C2623" letter-spacing="-0.5">
+    Serba<tspan fill="#5B7F64">Bed</tspan>
+  </text>
+  
+  <text x="52" y="42" font-family="'Plus Jakarta Sans', sans-serif" font-size="7" font-weight="600" fill="#8D6E63" letter-spacing="2">
+    COMFORT &amp; LIVING
+  </text>
+</svg>
